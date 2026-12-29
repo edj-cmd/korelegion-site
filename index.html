@@ -1,451 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kore Legion — Your team. Always on.</title>
-  <meta name="description" content="Kore deploys a team of intelligent AI agents that manage your legal, financial, health, work, and personal life — 24 hours a day, 7 days a week." />
-  <meta property="og:image" content="https://korelegion.com/assets/logo-full.jpg" />
-  <meta property="og:title" content="Kore Legion — Your team. Always on." />
-  <meta property="og:description" content="Kore deploys a team of intelligent AI agents that manage your legal, financial, health, work, and personal life — 24 hours a day, 7 days a week." />
-  <link rel="icon" href="assets/logo-icon.jpg" type="image/jpeg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kore Ventures</title>
+<meta name="description" content="Kore Ventures is a technology company working in robotics, artificial intelligence, software and automated trading.">
+<meta name="theme-color" content="#04060a">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar">
+  <a class="brand" href="#home" aria-label="Kore Ventures home">Kore Ventures</a>
+  <nav aria-label="Main"><a href="#robotics">Robotics</a><a href="#software">Software</a><a href="#dynasty">Dynasty</a><a href="#about">About</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button>
+</header>
 
-  <!-- ===== NAV ===== -->
-  <header class="nav" id="nav">
-    <a href="#top" class="nav__brand" aria-label="Kore Legion home">
-      <svg class="nav__mark" width="28" height="28" viewBox="0 0 70 70" aria-hidden="true">
-        <line x1="35" y1="14" x2="20" y2="30" stroke="#1a3a6b" stroke-width="1.2"/>
-        <line x1="35" y1="14" x2="35" y2="30" stroke="#1a3a6b" stroke-width="1.2"/>
-        <line x1="35" y1="14" x2="50" y2="30" stroke="#1a3a6b" stroke-width="1.2"/>
-        <line x1="20" y1="34" x2="11" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="20" y1="34" x2="22" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="35" y1="34" x2="22" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="35" y1="34" x2="35" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="35" y1="34" x2="48" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="50" y1="34" x2="48" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <line x1="50" y1="34" x2="59" y2="50" stroke="#0d2a55" stroke-width="1"/>
-        <circle cx="35" cy="11" r="6" fill="#e0b53d"/>
-        <circle cx="20" cy="32" r="5" fill="#1a56db"/>
-        <circle cx="35" cy="32" r="5" fill="#1a56db"/>
-        <circle cx="50" cy="32" r="5" fill="#1a56db"/>
-        <circle cx="11" cy="52" r="4" fill="#0f3a8a"/>
-        <circle cx="22" cy="52" r="4" fill="#0f3a8a"/>
-        <circle cx="35" cy="52" r="4" fill="#0f3a8a"/>
-        <circle cx="48" cy="52" r="4" fill="#0f3a8a"/>
-        <circle cx="59" cy="52" r="4" fill="#0f3a8a"/>
-      </svg>
-      <span class="nav__wordmark">KORE <em>LEGION</em></span>
-    </a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="#capabilities">Capabilities</a>
-      <a href="#agents">Agents</a>
-      <a href="#ghost">Ghost Protocol</a>
-      <a href="#pricing">Pricing</a>
-    </nav>
-    <a href="#waitlist" class="nav__cta">Join the waitlist</a>
-  </header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="All pages">
+    <a class="big" href="#robotics">Robotics</a>
+    <a class="big" href="#software">Software</a>
+    <ul>
+      <li><a href="#kore-legion"><img class="icon wide" src="img/logo-legion.webp" alt="" width="640" height="640">Kore Legion</a></li>
+      <li><a href="#kore-zero"><img class="icon" src="img/icon-zero.webp" alt="" width="512" height="512">Kore Zero</a></li>
+      <li><a href="#kore-ai"><img class="icon" src="img/icon-ai.webp" alt="" width="512" height="512">Kore AI</a></li>
+      <li><a href="#kore-tv"><img class="icon" src="img/icon-tv.svg" alt="" width="512" height="512">Kore TV</a></li>
+      <li><a href="#kore-remote"><img class="icon" src="img/icon-remote.webp" alt="" width="512" height="512">Kore Remote</a></li>
+    </ul>
+    <a class="big" href="#dynasty">Dynasty</a>
+    <a class="big" href="#about">About</a>
+  </nav>
+</div>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="top">
-    <canvas id="scene" class="hero__scene" aria-hidden="true"></canvas>
-    <div class="hero__inner">
-      <p class="hero__eyebrow reveal" data-reveal>Intelligent AI operating system</p>
-      <h1 class="hero__title reveal" data-reveal>
-        Your team.<br /><span class="gold">Always on.</span>
-      </h1>
-      <p class="hero__sub reveal" data-reveal>
-        Kore deploys a team of intelligent agents that manage your legal, financial, health,
-        work, and personal life — twenty-four hours a day, seven days a week.
-      </p>
-      <div class="hero__actions reveal" data-reveal>
-        <a href="#waitlist" class="btn btn--gold">Join the waitlist</a>
-        <a href="#agents" class="btn btn--ghost">Meet the agents</a>
-      </div>
-      <div class="hero__tiers reveal" data-reveal>
-        <span><strong>KORE</strong> · 6 agents</span>
-        <span class="divider"></span>
-        <span><strong>KORE LEGION</strong> · 18 agents</span>
-      </div>
-      <div class="hero__status reveal" data-reveal aria-hidden="true">
-        <span class="hero__status-dot"></span>
-        <span>SYSTEM ONLINE · 6 AGENTS ACTIVE</span>
-      </div>
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero" id="hero">
+    <picture class="poster" aria-hidden="true"><source media="(max-width:760px)" data-srcset="img/hero-tall.webp"><img data-src="img/hero-wide.webp" alt="A white and black companion drone hovering over a wet street at night, shining a light on the ground"></picture>
+    <canvas id="wake" role="img" aria-label="A live 3D view of the companion drone. Its blue ring light comes on in the dark, its four arms unfold and it lifts off, turning to follow your pointer"></canvas>
+    <i class="ignite" aria-hidden="true"></i>
+    <div class="in">
+      <h1><span class="ln"><span>Robots, AI and software.</span></span> <span class="ln"><span>Built under one roof.</span></span></h1>
+      <p class="lead">A companion drone. An AI that runs on your own computer. Five apps. A trading company run by its own software.</p>
+      <p class="go"><a class="btn" href="#robotics">Meet the drone</a><a class="btn line" href="#software">See the software</a></p>
     </div>
-    <div class="hero__scroll" aria-hidden="true">
-      <span>Scroll</span>
-      <i></i>
+    <small class="cap">Concept design by Kore Robotics</small>
+    <i class="scrollcue" aria-hidden="true"></i>
+  </section>
+
+  <section class="creed3" aria-labelledby="how">
+    <h2 id="how">How we build</h2>
+    <ol>
+      <li><b>01</b><h3 class="reads">Make the whole thing.</h3><p class="reads">The machine, the mind behind it and the app in your hand. We'd rather build all three than bolt somebody else's together.</p></li>
+      <li><b>02</b><h3 class="reads">Put you in charge.</h3><p class="reads">The drone is being designed to answer to you, and Kore AI can run on a computer in your own house. You hold the controls.</p></li>
+      <li><b>03</b><h3 class="reads">Stay ahead of the times.</h3><p class="reads">If it feels like something you already own, it isn't finished.</p></li>
+    </ol>
+  </section>
+
+  <section class="door robo">
+    <picture><source media="(max-width:760px)" srcset="img/ride-tall.webp"><img class="fill drift" src="img/ride-wide.webp" alt="The companion drone hovers beside a person in a hooded jacket on a street at night" loading="lazy" decoding="async"></picture>
+    <div class="in"><span class="tag">Kore Robotics</span><h2>It comes out of your backpack.</h2><p>A companion drone with an AI on board. It follows you, talks with you and puts itself away.</p><a class="more" href="#robotics">Go for a walk with it</a></div>
+    <small class="cap">Concept design by Kore Robotics</small>
+  </section>
+
+  <section class="five">
+    <div class="glimpse" aria-hidden="true"><img src="img/peek-legion.webp" alt="" loading="lazy" decoding="async"><img src="img/peek-zero.webp" alt="" loading="lazy" decoding="async"><img src="img/peek-ai.webp" alt="" loading="lazy" decoding="async"><img src="img/peek-tv.webp" alt="" loading="lazy" decoding="async"><img src="img/peek-remote.webp" alt="" loading="lazy" decoding="async"></div>
+    <span class="tag">Kore software</span>
+    <h2>Five apps. All built here.</h2>
+    <ul>
+      <li><a href="#kore-legion"><img class="icon wide" src="img/logo-legion.webp" alt="" width="640" height="640" loading="lazy"><b>Kore Legion</b><span>A team that has your back.</span></a></li>
+      <li><a href="#kore-zero"><img class="icon" src="img/icon-zero.webp" alt="" width="512" height="512" loading="lazy"><b>Kore Zero</b><span>Works when nothing else does.</span></a></li>
+      <li><a href="#kore-ai"><img class="icon" src="img/icon-ai.webp" alt="" width="512" height="512" loading="lazy"><b>Kore AI</b><span>A mind on your own Mac.</span></a></li>
+      <li><a href="#kore-tv"><img class="icon" src="img/icon-tv.svg" alt="" width="512" height="512" loading="lazy"><b>Kore TV</b><span>Lights down, screen on.</span></a></li>
+      <li><a href="#kore-remote"><img class="icon" src="img/icon-remote.webp" alt="" width="512" height="512" loading="lazy"><b>Kore Remote</b><span>Your computer in your hand.</span></a></li>
+    </ul>
+    <a class="more" href="#software">See all five</a>
+  </section>
+
+  <section class="door dyn">
+    <div class="film" data-live="gyro"><img src="img/gyro.webp" alt="Three black metal rings swing around a dark sphere that stays level" loading="lazy" decoding="async"></div>
+    <div class="in"><span class="tag">Kore Dynasty</span><h2>It trades by the rules.</h2><p>Our private trading company. It's automated, it trades its own money, and it keeps to itself.</p><a class="more" href="#dynasty">See how it handles a trade</a></div>
+  </section>
+</div>
+
+<!-- ROBOTICS -->
+<div class="page" id="p-robotics" hidden>
+  <section class="ride" id="ride" data-ride="world" style="--beats:12">
+    <div class="stage">
+      <picture class="cover" aria-hidden="true"><source media="(max-width: 760px)" srcset="img/first-world-tall.webp"><img src="img/first-world-wide.webp" alt="" loading="lazy" decoding="async"></picture>
+      <canvas class="scene" id="world" role="img" aria-label="A live 3D scene. As you scroll, a companion drone unfolds from a backpack, follows its owner down a street at night, talks, finds a car, sounds an alarm, flies with a second drone and folds itself away again"></canvas>
+      <ol class="says">
+      <li><img src="img/ride-0.webp" alt="A person in a hooded jacket walks down a wet street at night with a slim black pack on their back" loading="lazy"><div><span class="tag">Kore Robotics</span><h1>It has your back.</h1><p>A companion drone with Kore AI on board. Eyes, a voice and wings, and it goes where you go.</p></div></li>
+      <li><img src="img/ride-1.webp" alt="Close view of the closed pack" loading="lazy"><div><h2>It rides with you.</h2><p>Folded flat in the pack, charged and quiet. It comes out when there's a reason.</p></div></li>
+      <li><img src="img/ride-2.webp" alt="The pack open, with the folded drone inside" loading="lazy"><div><h2>You just say it.</h2><q>Kore, light me up.</q></div></li>
+      <li><img src="img/ride-3.webp" alt="The drone in the air above the open pack" loading="lazy"><div><h2>Out in a breath.</h2><p>The pack opens, it lifts off your back, and four arms swing out.</p></div></li>
+      <li><img src="img/ride-4.webp" alt="The drone facing the person while a grid of light measures them" loading="lazy"><div><h2>It knows who it's with.</h2><p>It sees people, objects and places, and it can tell you apart from everybody else.</p></div></li>
+      <li><img src="img/ride-5.webp" alt="The drone flying behind the person, lighting the ground ahead" loading="lazy"><div><h2>It keeps your pace.</h2><p>No sticks, no phone. It follows on its own and lights the ground in front of you.</p></div></li>
+      <li><img src="img/ride-6.webp" alt="The drone hovering beside the person, talking" loading="lazy"><div><h2>Talk to it.</h2><q>Where did I park?</q><q class="it">Two rows over. I'll show you.</q></div></li>
+      <li><img src="img/ride-7.webp" alt="The drone lighting up a parked car down the street" loading="lazy"><div><h2>Then it leads the way.</h2><p>It flies ahead, finds the car and puts a light on it.</p></div></li>
+      <li><img src="img/ride-8.webp" alt="The drone flashing red and white overhead" loading="lazy"><div><h2>It can get loud.</h2><p>Siren, strobe, and a recording from above. Nothing on it is a weapon.</p></div></li>
+      <li><img src="img/ride-9.webp" alt="Two drones fly together above the person, and a line of light passes from one to the other" loading="lazy"><div><h2>Swarm capable.</h2><p>That's where this is headed. Two fly together, one takes over, and the other peels off to recharge.</p></div></li>
+      <li><img src="img/ride-10.webp" alt="A house, a car and a person seen from above, each with its own drone" loading="lazy"><div><h2>One at home, one in the car, one on you.</h2><p>Wherever you are, there's one close by that's rested and ready.</p></div></li>
+      <li><img src="img/ride-11.webp" alt="The folded drone settling back into the pack" loading="lazy"><div><h2>And it puts itself away.</h2><p>Folds, docks, charges. The pack closes until you need it again.</p></div></li>
+      </ol>
+      <small class="cap">Concept design. Not for sale.</small>
     </div>
   </section>
 
-  <!-- ===== CAPABILITIES ===== -->
-  <section class="section capabilities" id="capabilities">
-    <div class="section__head">
-      <p class="kicker reveal" data-reveal>What Kore can do</p>
-      <h2 class="section__title reveal" data-reveal>These aren't chatbots.<br />They're <span class="gold">agents.</span></h2>
-      <p class="section__lead reveal" data-reveal>
-        A chatbot answers when you ask. An agent acts — on its own, on your behalf,
-        across every channel available to it.
-      </p>
-    </div>
-
-    <div class="cap-grid">
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="phone"></div>
-        <h3>Live voice calls</h3>
-        <p>Your agents pick up the phone and call people — emergency contacts, your attorney, your family. Real conversations, in real time, that understand your situation.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="message"></div>
-        <h3>Text messaging</h3>
-        <p>Agents text you directly and reach the people in your life the moment something needs attention. Personal and immediate — not a notification you swipe away.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="mail"></div>
-        <h3>Email, both ways</h3>
-        <p>Every agent has its own email address. They send, receive, and hold full back-and-forth conversations — handled automatically on your behalf.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="hash"></div>
-        <h3>Your command center</h3>
-        <p>Your entire system lives in one workspace. Every agent has its own channel posting updates, briefings, and alerts. Talk to any of them, anytime.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="drive"></div>
-        <h3>Documents on file</h3>
-        <p>Briefings, legal summaries, financial reports — saved automatically to your drive. Always there when you need them, organized without you lifting a finger.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="network"></div>
-        <h3>Cross-agent intelligence</h3>
-        <p>When one agent learns something, every agent that needs to know, knows. Spot a missed payment, flag the legal risk, track the stress — all on its own.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="ai"></div>
-        <h3>Always in the loop</h3>
-        <p>Kore briefs Claude and Grok automatically — so any AI you talk to is already up to date on your life. No re-explaining. Your context travels with you.</p>
-      </article>
-      <article class="cap-card" data-reveal>
-        <div class="cap-card__icon" data-icon="clock"></div>
-        <h3>Scheduled &amp; automatic</h3>
-        <p>Your agents don't wait to be asked. Morning briefings, evening check-ins, weekly reports, payment reminders, wellness alerts — running whether you think about it or not.</p>
-      </article>
-    </div>
-
-    <p class="capabilities__closer reveal" data-reveal>
-      Kore doesn't just respond to your life. <span class="gold">It manages it.</span>
-    </p>
+  <section class="door macro">
+    <img class="fill drift" src="img/macro.webp" alt="Close view of the drone's black glass face and its blue ring light" loading="lazy" decoding="async">
+    <div class="in"><h2>It answers to you.</h2><p>It's being designed to know its owner and listen to them. Kore plans to keep the software locked down, so nobody can rework it or turn it against people.</p></div>
+    <small class="cap">Concept design by Kore Robotics</small>
   </section>
 
-  <!-- ===== AGENTS ===== -->
-  <section class="section agents" id="agents">
-    <div class="section__head">
-      <p class="kicker reveal" data-reveal>Meet your team</p>
-      <h2 class="section__title reveal" data-reveal>Six agents. <span class="gold">One system.</span></h2>
-      <p class="section__lead reveal" data-reveal>
-        Each one owns a part of your life. Together they run all of it.
-        Tap any agent for the full breakdown.
-      </p>
-    </div>
+  <a class="next" href="#software"><span>Next</span><b>Kore software</b><i aria-hidden="true"></i></a>
+</div>
 
-    <div class="agent-grid" id="agentGrid"></div>
+<!-- SOFTWARE -->
+<div class="page" id="p-software" hidden>
+  <section class="intro">
+    <div class="lede"><span class="tag">Kore software</span>
+    <h1><span>Five apps.</span> <span>No two alike.</span></h1>
+    <p>Thought up, designed and built under this roof.</p></div>
+    <ul aria-label="The apps"><li><a href="#kore-legion" aria-label="Kore Legion"><img class="icon wide" src="img/logo-legion.webp" alt="" width="640" height="640"></a></li><li><a href="#kore-zero" aria-label="Kore Zero"><img class="icon" src="img/icon-zero.webp" alt="" width="512" height="512"></a></li><li><a href="#kore-ai" aria-label="Kore AI"><img class="icon" src="img/icon-ai.webp" alt="" width="512" height="512"></a></li><li><a href="#kore-tv" aria-label="Kore TV"><img class="icon" src="img/icon-tv.svg" alt="" width="512" height="512"></a></li><li><a href="#kore-remote" aria-label="Kore Remote"><img class="icon" src="img/icon-remote.webp" alt="" width="512" height="512"></a></li></ul>
   </section>
-
-  <!-- ===== AGENTS IN ACTION ===== -->
-  <section class="section action" id="action">
-    <div class="section__head">
-      <p class="kicker reveal" data-reveal>Agents in action</p>
-      <h2 class="section__title reveal" data-reveal>This is what it<br />looks like to <span class="gold">have a team.</span></h2>
-      <p class="section__lead reveal" data-reveal>
-        Real moments, handled in real time. Pick a scenario — watch how your agents respond.
-      </p>
-    </div>
-
-    <div class="action__layout">
-      <div class="action__menu" id="actionMenu" role="tablist" aria-label="Scenarios"></div>
-      <div class="action__stage">
-        <div class="device" id="actionDevice">
-          <div class="device__bar" id="deviceBar">
-            <span class="device__dot"></span>
-            <div class="device__id">
-              <strong id="deviceName">Shield</strong>
-              <span id="deviceRole">Legal Intelligence</span>
-            </div>
-            <span class="device__live">LIVE</span>
-          </div>
-          <p class="device__context" id="deviceContext"></p>
-          <div class="device__thread" id="deviceThread"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== GHOST PROTOCOL ===== -->
-  <section class="section ghost" id="ghost">
-    <div class="ghost__inner">
-      <p class="kicker kicker--gold reveal" data-reveal>Ghost Protocol</p>
-      <h2 class="ghost__title reveal" data-reveal>
-        The system that protects you<br />when you <span class="gold">can't protect yourself.</span>
-      </h2>
-      <p class="ghost__lead reveal" data-reveal>
-        Most people don't realize they need help until it's too late to ask for it.
-        Ghost Protocol runs silently in the background every hour of every day —
-        watching for the moment you go quiet. When it comes, it doesn't wait.
-      </p>
-
-      <div class="timeline" id="timeline">
-        <div class="timeline__line" aria-hidden="true"><span class="timeline__progress" id="tlProgress"></span></div>
-
-        <div class="tl-step" data-reveal>
-          <div class="tl-step__time">24<small>hrs</small></div>
-          <div class="tl-step__body">
-            <h3>A personal check-in</h3>
-            <p>Vera texts you directly. A real check-in, not an automated ping — making sure you're okay. Replying, or just using the app normally, resets the clock.</p>
-          </div>
-        </div>
-        <div class="tl-step" data-reveal>
-          <div class="tl-step__time">48<small>hrs</small></div>
-          <div class="tl-step__body">
-            <h3>The system escalates</h3>
-            <p>Every agent is alerted. A flag goes up across your entire system and active escalation begins.</p>
-          </div>
-        </div>
-        <div class="tl-step" data-reveal>
-          <div class="tl-step__time">72<small>hrs</small></div>
-          <div class="tl-step__body">
-            <h3>Your people are reached</h3>
-            <p>Your emergency contacts are texted directly — with a full explanation of who Vera is, what Kore is, and exactly what's happening. No one is left confused or without a plan.</p>
-          </div>
-        </div>
-        <div class="tl-step" data-reveal>
-          <div class="tl-step__time">7<small>days</small></div>
-          <div class="tl-step__body">
-            <h3>Legal protection activates — and keeps going</h3>
-            <p>Your attorney receives a complete legal briefing — your active case, court dates, outstanding fees, everything they need to act immediately. This alert repeats every 24 hours after that. It doesn't fire once and go quiet — it keeps escalating for as long as you're actually unreachable.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="ghost__arrest reveal" data-reveal>
-        <div class="ghost__arrest-glow" aria-hidden="true"></div>
-        <p class="ghost__arrest-label">AND IF YOU'RE ARRESTED?</p>
-        <p class="ghost__arrest-text">
-          You don't have to wait. Say <span class="gold">"I'm being arrested"</span> — Shield fires instantly.
-          Attorney notified. Emergency contact notified. Bail monitoring starts. All within
-          <strong>five minutes</strong>. The moment bail is set, everyone finds out.
-        </p>
-      </div>
-
-      <p class="ghost__closer reveal" data-reveal>
-        If you can't speak for yourself — <span class="gold">Vera speaks for you.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===== DEAD MAN'S SWITCH ===== -->
-  <section class="section dms" id="dms">
-    <div class="dms__inner">
-      <p class="kicker kicker--gold reveal" data-reveal>The Dead Man's Switch</p>
-      <h2 class="dms__title reveal" data-reveal>For the people<br />you'd <span class="gold">leave behind.</span></h2>
-      <p class="dms__lead reveal" data-reveal>
-        This is the feature nobody wants to think about. But everybody should have.
-        If someone confirms you've passed, Kore doesn't go dark. It responds with
-        humanity — like something that knew you.
-      </p>
-
-      <ul class="dms__list">
-        <li data-reveal><span></span>Your loved ones receive your personal message — in your words, the things you wanted them to hear.</li>
-        <li data-reveal><span></span>Vera asks about the people and things that mattered most, so nothing important gets overlooked.</li>
-        <li data-reveal><span></span>All wellness alerts and scheduled calls stop permanently. Your people aren't bombarded during the hardest moment of their lives.</li>
-        <li data-reveal><span></span>Vera stays available — your family can reach it whenever they need to. To ask questions, to feel connected, to remember.</li>
-        <li data-reveal><span></span>Over time, having learned your voice and your stories, Vera speaks about you to the people who loved you. Not pretending to be you. Representing you.</li>
-      </ul>
-
-      <p class="dms__closer reveal" data-reveal>
-        Most systems go dark when you do. <span class="gold">Kore doesn't.</span><br />
-        <em>You built something that outlasts you. The people you love will know that.</em>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===== KORE vs LEGION ===== -->
-  <section class="section legion" id="legion">
-    <div class="section__head">
-      <p class="kicker reveal" data-reveal>Choose your deployment</p>
-      <h2 class="section__title reveal" data-reveal>Start with <span class="gold">Kore.</span><br />Scale to <span class="gold">Legion.</span></h2>
-    </div>
-
-    <div class="tier-grid">
-      <article class="tier" data-reveal>
-        <header class="tier__head">
-          <h3>Kore</h3>
-          <p class="tier__count"><span data-count="6">0</span> agents</p>
-        </header>
-        <p class="tier__desc">The personal system. Six core agents handling your legal, financial, health, work, and personal clarity. Everything you need to run your world.</p>
-        <ul class="tier__list">
-          <li>Vera · Chief of Staff</li>
-          <li>Shield · Legal Intelligence</li>
-          <li>Ledger · Personal Finance</li>
-          <li>Haven · Health &amp; Performance</li>
-          <li>Rex · Work Assistant</li>
-          <li>Sal · Personal Advisor</li>
-        </ul>
-        <a href="#waitlist" class="btn btn--ghost tier__cta">Join Kore</a>
-      </article>
-
-      <article class="tier tier--featured" data-reveal>
-        <div class="tier__badge">Full deployment</div>
-        <header class="tier__head">
-          <h3>Kore Legion</h3>
-          <p class="tier__count"><span data-count="18">0</span> agents</p>
-        </header>
-        <p class="tier__desc">Everything in Kore, plus twelve more agents covering travel, research, relationships, content, security, nutrition, legacy planning and more — fully customizable.</p>
-        <div class="tier__feature">
-          <h4>Your team. Your rules.</h4>
-          <p>Nineteen agent slots. The core come ready to deploy. The rest are yours to build — name them, define their lane, set their schedule, shape their personality. No two Legions look the same. Because no two lives do.</p>
-        </div>
-        <a href="#waitlist" class="btn btn--gold tier__cta">Join Kore Legion</a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===== VALUE / COST ===== -->
-  <section class="section value" id="value">
-    <div class="value__inner">
-      <p class="kicker kicker--gold reveal" data-reveal>The math</p>
-      <h2 class="value__title reveal" data-reveal>Hire this team in real life,<br />and you'd be <span class="gold">broke.</span></h2>
-      <p class="value__lead reveal" data-reveal>
-        Every agent does the job of a professional you'd normally pay a salary.
-        Put a price on each one and the numbers get absurd fast.
-      </p>
-
-      <ul class="value__list">
-        <li data-reveal><span class="value__role">Chief of staff</span><span class="value__price">$6,000<small>/mo</small></span></li>
-        <li data-reveal><span class="value__role">Lawyer on retainer</span><span class="value__price">$5,000<small>/mo</small></span></li>
-        <li data-reveal><span class="value__role">Personal CFO</span><span class="value__price">$4,000<small>/mo</small></span></li>
-        <li data-reveal><span class="value__role">Executive assistant</span><span class="value__price">$4,500<small>/mo</small></span></li>
-        <li data-reveal><span class="value__role">Performance coach</span><span class="value__price">$1,500<small>/mo</small></span></li>
-      </ul>
-
-      <div class="value__total reveal" data-reveal>
-        <span>A team like that runs you</span>
-        <strong>$21,000+<small>/mo</small></strong>
-      </div>
-
-      <p class="value__closer reveal" data-reveal>
-        Kore is every one of them — <span class="gold">for a fraction of the cost.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===== PRICING ===== -->
-  <section class="section pricing" id="pricing">
-    <div class="section__head">
-      <p class="kicker kicker--gold reveal" data-reveal>Simple pricing</p>
-      <h2 class="section__title reveal" data-reveal>Get the whole team.<br /><span class="gold">Or just Shield.</span></h2>
-      <p class="section__lead reveal" data-reveal>The full system, or legal protection on its own — no add-ons, no surprises.</p>
-    </div>
-
-    <div class="pricing__grid">
-      <div class="pricing__card reveal" data-reveal>
-        <div class="pricing__badge">Most popular</div>
-        <div class="pricing__amount">
-          <span class="pricing__dollar">$</span>
-          <span class="pricing__num">25</span>
-          <span class="pricing__per">/month</span>
-        </div>
-        <p class="pricing__tagline">All 6 agents. All features. No limits on conversations.</p>
-        <ul class="pricing__features">
-          <li>All 6 AI agents — Vera, Shield, Ledger, Haven, Rex, and Sal</li>
-          <li>Voice calls with every agent — in the app, no phone number needed</li>
-          <li>Your own dedicated phone number for agent outbound calls</li>
-          <li>Google (Calendar + Gmail + Drive) integration</li>
-          <li>Slack integration — private channels for every agent</li>
-          <li>Ghost Protocol — 24/7 wellness monitoring</li>
-          <li>Attorney notification on arrest or emergency</li>
-          <li>Morning briefings, evening check-ins, weekly reports</li>
-          <li>Full conversation history across all agents</li>
-          <li>Dead Man's Switch — your system keeps running for the people you love</li>
-        </ul>
-        <a href="#waitlist" class="btn btn--gold pricing__cta">Start free trial — 14 days</a>
-        <p class="pricing__fine">No credit card required. Cancel anytime.</p>
-      </div>
-
-      <div class="pricing__card pricing__card--compact reveal" data-reveal>
-        <div class="pricing__badge pricing__badge--blue">Kore: Shield</div>
-        <div class="pricing__amount">
-          <span class="pricing__dollar">$</span>
-          <span class="pricing__num">20</span>
-          <span class="pricing__per">/month</span>
-        </div>
-        <p class="pricing__tagline">Just legal protection. Nothing else. For when that's the only agent you need.</p>
-        <ul class="pricing__features">
-          <li>Live voice coaching the moment you're pulled over or arrested</li>
-          <li>Tamper-evident GPS + audio evidence, signed and stored automatically</li>
-          <li>Attorney notified instantly — with confirmed bond, bail, and holding facility, not a guess</li>
-          <li>Your emergency contact gets a real page and can text Shield anything — bond, how to pay, what's next</li>
-          <li>Wellness monitoring built in — Shield notices if you go quiet too</li>
-          <li>Probation &amp; case tracking — court dates, hours, fees, all in one place</li>
-        </ul>
-        <a href="#waitlist" class="btn btn--ghost pricing__cta">Join the Shield waitlist</a>
-        <p class="pricing__fine">No credit card required. Cancel anytime.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== WAITLIST ===== -->
-  <section class="section waitlist" id="waitlist">
-    <div class="waitlist__inner">
-      <p class="kicker kicker--gold reveal" data-reveal>Early access</p>
-      <h2 class="waitlist__title reveal" data-reveal>Ready for a system that<br /><span class="gold">actually runs your life?</span></h2>
-      <p class="waitlist__lead reveal" data-reveal>
-        We're onboarding people one at a time. Join the waitlist and we'll reach out
-        when your spot opens.
-      </p>
-
-      <form class="waitlist__form reveal" data-reveal id="waitlistForm">
-        <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" />
-        <div class="waitlist__choice">
-          <label><input type="radio" name="tier" value="Kore" checked /> Kore</label>
-          <label><input type="radio" name="tier" value="Kore Legion" /> Kore Legion</label>
-        </div>
-        <button type="submit" class="btn btn--gold">Request access</button>
-      </form>
-      <p class="waitlist__note" id="waitlistNote" hidden>You're on the list. We'll be in touch.</p>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="footer__brand">
-      <span class="nav__wordmark">KORE <em>LEGION</em></span>
-      <p>Empowering people through intelligent systems.</p>
-    </div>
-    <div class="footer__meta">
-      <a href="mailto:contact@korelegion.com">contact@korelegion.com</a>
-      <span>© 2026 Kore Legion. All rights reserved.</span>
-    </div>
-  </footer>
-
-  <!-- ===== AGENT DETAIL DRAWER ===== -->
-  <div class="drawer" id="drawer" aria-hidden="true">
-    <div class="drawer__backdrop" data-close></div>
-    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
-      <button class="drawer__close" data-close aria-label="Close">&times;</button>
-      <div class="drawer__content" id="drawerContent"></div>
-    </aside>
+  <div class="deck">
+    <a class="slab s-legion" href="#kore-legion"><div class="card"><picture><source media="(max-width:760px)" srcset="img/peek-legion-s.webp"><img class="world" src="img/peek-legion.webp" alt="" loading="lazy" decoding="async"></picture><span class="tab" aria-hidden="true"><em>01</em>Kore Legion</span><div class="txt"><img class="icon wide" src="img/logo-legion.webp" alt="" width="640" height="640" loading="lazy"><h2>Kore Legion</h2><p>A team of nineteen AI agents that looks after your life, even when you can't.</p><b class="open">Meet the team</b></div></div></a>
+    <a class="slab s-zero" href="#kore-zero"><div class="card"><picture><source media="(max-width:760px)" srcset="img/peek-zero-s.webp"><img class="world" src="img/peek-zero.webp" alt="" loading="lazy" decoding="async"></picture><span class="tab" aria-hidden="true"><em>02</em>Kore Zero</span><div class="txt"><img class="icon" src="img/icon-zero.webp" alt="" width="512" height="512" loading="lazy"><h2>Kore Zero</h2><p>The signal drops, the lights go out, and your phone still knows what to do.</p><b class="open">See it work with no signal</b></div></div></a>
+    <a class="slab s-ai" href="#kore-ai"><div class="card"><picture><source media="(max-width:760px)" srcset="img/peek-ai-s.webp"><img class="world" src="img/peek-ai.webp" alt="" loading="lazy" decoding="async"></picture><span class="tab" aria-hidden="true"><em>03</em>Kore AI</span><div class="txt"><img class="icon" src="img/icon-ai.webp" alt="" width="512" height="512" loading="lazy"><h2>Kore AI</h2><p>A mind that lives on your own Mac, remembers you and talks back.</p><b class="open">Watch it think</b></div></div></a>
+    <a class="slab s-tv" href="#kore-tv"><div class="card"><picture><source media="(max-width:760px)" srcset="img/peek-tv-s.webp"><img class="world" src="img/peek-tv.webp" alt="" loading="lazy" decoding="async"></picture><span class="tab" aria-hidden="true"><em>04</em>Kore TV</span><div class="txt"><img class="icon" src="img/icon-tv.svg" alt="" width="512" height="512" loading="lazy"><h2>Kore TV</h2><p>Lights down, screen on, and nothing between you and what you came to watch.</p><b class="open">Take a seat</b></div></div></a>
+    <a class="slab s-remote" href="#kore-remote"><div class="card"><picture><source media="(max-width:760px)" srcset="img/peek-remote-s.webp"><img class="world" src="img/peek-remote.webp" alt="" loading="lazy" decoding="async"></picture><span class="tab" aria-hidden="true"><em>05</em>Kore Remote</span><div class="txt"><img class="icon" src="img/icon-remote.webp" alt="" width="512" height="512" loading="lazy"><h2>Kore Remote</h2><p>Your whole computer, in your hand.</p><b class="open">Drive it yourself</b></div></div></a>
   </div>
+</div>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="js/agents.js"></script>
-  <script src="js/scenarios.js"></script>
-  <script src="js/main.js"></script>
+<!-- KORE LEGION -->
+<div class="page app-legion" id="p-kore-legion" hidden>
+  <section class="ride" data-ride="legion" style="--beats:8">
+    <div class="stage">
+      <picture class="cover" aria-hidden="true"><source media="(max-width: 760px)" srcset="img/first-legion-tall.webp"><img src="img/first-legion-wide.webp" alt="" loading="lazy" decoding="async"></picture>
+      <canvas class="scene" role="img" aria-label="Points of light around you, one for each agent. As you scroll they change formation: a team, a chain of messages, an alarm, a phone line, a search through records, and lanterns"></canvas>
+      <ol class="says">
+      <li><img src="img/peek-legion.webp" alt="Nineteen figures made of coloured points of light stand together in the dark" loading="lazy"><div><img class="icon wide" src="img/logo-legion.webp" alt="Kore Legion logo" width="640" height="640"><h1>Your team. Always on.</h1><p>Nineteen AI agents that look after your life together, day and night, from the Slack you already have open.</p></div></li>
+      <li><div><h2>Six to start. The rest are yours.</h2><p><b style="--c:#e8b93c">Vera</b> runs the day. <b style="--c:#5aa2ee">Shield</b> watches the legal side, <b style="--c:#2dbd8e">Ledger</b> the money, <b style="--c:#8bc63f">Haven</b> your health, <b style="--c:#f0709a">Rex</b> your work, and <b style="--c:#a98bff">Sal</b> is the one you talk to.</p></div></li>
+      <li><div><h2>They tell each other.</h2><p>Ledger sees a bill double. Rex writes the email that disputes it. Vera makes sure it got fixed. You hear about it once, when it's done.</p></div></li>
+      <li><div><h2>Ghost Protocol</h2><p>You go quiet, and they notice.</p><ol class="clock"><li><b>24 hours</b>Vera checks on you.</li><li><b>48 hours</b>Every agent goes on alert.</li><li><b>72 hours</b>Your people get a text that explains it.</li><li><b>7 days</b>Your attorney gets a full briefing, again every day.</li></ol></div></li>
+      <li><div><h2>Emergency pullover</h2><q>I'm being pulled over.</q><q class="it">I'm on the line. Hands on the wheel. I'm recording.</q><p>Shield calls you in seconds, talks you through it and sends the recording to your attorney.</p></div></li>
+      <li><div><h2>The search</h2><p>If you ever get locked up, it goes looking. It checks county records until the booking posts, then tells your attorney and your family where you are and what the bond is.</p></div></li>
+      <li><div><h2>Dead Man's Switch</h2><p>The people you love get the message you wrote, in your words. The alerts stop. Vera stays, for whatever they want to ask.</p></div></li>
+      <li><div><h2>Nineteen of them. One of you.</h2><p>That's the whole idea.</p></div></li>
+      </ol>
+      <small class="cap">Example names and records</small>
+    </div>
+  </section>
+  <section class="crew">
+    <h2>Meet the six.</h2>
+    <ul>
+      <li style="--c:#e8b93c"><i>Chief of staff</i><b>Vera</b><p>Has your briefing ready before you're up. Makes the calls, books the table, moves the meeting and keeps the other agents on the same page.</p></li>
+      <li style="--c:#5aa2ee"><i>Legal</i><b>Shield</b><p>Tracks court dates, fees and deadlines on ordinary days, and moves fast on the bad ones.</p></li>
+      <li style="--c:#2dbd8e"><i>Money</i><b>Ledger</b><p>Warns you before a bill is due, and on payday tells you what to pay first.</p></li>
+      <li style="--c:#8bc63f"><i>Health</i><b>Haven</b><p>Writes your training week, asks how you slept and backs off when your body needs it.</p></li>
+      <li style="--c:#f0709a"><i>Work</i><b>Rex</b><p>Drafts the email, preps the meeting and tells you straight when it's a bad idea.</p></li>
+      <li style="--c:#a98bff"><i>Advisor</i><b>Sal</b><p>Private by design. What you tell Sal doesn't go to the others.</p></li>
+    </ul>
+    <div class="seats">
+      <div class="dots" role="img" aria-label="Nineteen seats: six filled, thirteen open"><i style="--c:#e8b93c"></i><i style="--c:#5aa2ee"></i><i style="--c:#2dbd8e"></i><i style="--c:#8bc63f"></i><i style="--c:#f0709a"></i><i style="--c:#a98bff"></i><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div>
+      <h3>Thirteen more seats, and you fill them.</h3><p>Name an agent, give it a job, set its hours and its personality. No two Legions look the same, because no two lives do.</p>
+    </div>
+    <p class="fineprint">Kore Legion isn't a law firm, a doctor or a bank, and it doesn't replace one. It gets the right people moving.</p>
+  </section>
+
+  <a class="next" href="#kore-zero"><img class="icon" src="img/icon-zero.webp" alt="" width="512" height="512" loading="lazy"><span>Next</span><b>Kore Zero</b><i aria-hidden="true"></i></a>
+</div>
+
+<!-- KORE ZERO -->
+<div class="page app-zero" id="p-kore-zero" hidden>
+  <section class="ride" data-ride="zero" style="--beats:7">
+    <div class="stage">
+      <div class="scene" role="img" aria-label="A hurricane turns over Florida at night and the city lights go out. An iPhone in front keeps showing radar, supplies, step cards, answers and a saved map"></div>
+      <ol class="says">
+      <li><img src="img/peek-zero.webp" alt="A hurricane off the coast of Florida at night, with an iPhone showing a step by step card" loading="lazy"><div><img class="icon" src="img/icon-zero.webp" alt="Kore Zero app icon" width="512" height="512"><h1>Kore Zero</h1><p>When the signal drops, your phone still knows what to do.</p><p class="soon">In the App Store. Free, in the United States.</p></div></li>
+      <li><div><h2>See it coming.</h2><p>Live radar, storms, fires and public cameras on one map while you're online.</p></div></li>
+      <li><div><h2>Know how long you'll last.</h2><p>Count your water, food and supplies once. It tells you how many days your home is good for, and what runs out first.</p></div></li>
+      <li><div><h2>Then everything goes out.</h2><p>No power. No bars. Kore Zero doesn't notice, because it was never depending on them.</p></div></li>
+      <li><div><h2>One card at a time.</h2><p>Checked, step by step help for the moment you're in. No searching, no scrolling, no guessing.</p></div></li>
+      <li><div><h2>Ask it anyway.</h2><p>Ask Kore answers on the phone itself, with no internet at all. Full answers need an iPhone 15 Pro or newer.</p></div></li>
+      <li><div><h2>Know the way out.</h2><p>Save the map before you need it, and it opens when nothing else will.</p></div></li>
+      </ol>
+      <small class="cap">Example screens</small>
+    </div>
+  </section>
+  <section class="kit">
+    <h2>Made for the whole house.</h2>
+    <ul>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="32" height="18" rx="4"/><path d="M42 21v6M24 19l-5 6h8l-5 6"/></svg><h3>Backup power</h3><p>Pick what has to stay on, and it sizes the battery or the generator.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23L24 9l17 14M12 20v19h24V20"/><circle cx="24" cy="27" r="3.5"/><path d="M17.5 39c1-5 12-5 13 0"/></svg><h3>A household plan</h3><p>Who's in the house, who to call and where everybody meets.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M16 24.5l5.5 5.5L32 19"/></svg><h3>No account</h3><p>Nothing to sign up for. Open it and start.</p></li>
+    </ul>
+    <p class="call">Kore Zero is a guide. In an emergency, call 911 first.</p>
+  </section>
+
+  <a class="next" href="#kore-ai"><img class="icon" src="img/icon-ai.webp" alt="" width="512" height="512" loading="lazy"><span>Next</span><b>Kore AI</b><i aria-hidden="true"></i></a>
+</div>
+
+<!-- KORE AI -->
+<div class="page app-ai" id="p-kore-ai" hidden>
+  <section class="ride" data-ride="brain" style="--beats:7">
+    <div class="stage">
+      <canvas class="scene" role="img" aria-label="A brain made of points of light that ripples as it listens, sparks as it thinks and pulses as it speaks, then turns into pages, a Mac and an iPhone"></canvas>
+      <ol class="says">
+      <li><img src="img/peek-ai.webp" alt="A brain made of violet points of light" loading="lazy"><div><img class="icon" src="img/icon-ai.webp" alt="Kore AI app icon" width="512" height="512"><h1>Kore AI</h1><p>A mind that lives on your own Mac. It remembers you, talks with you, and it's yours.</p></div></li>
+      <li><div><h2>It listens.</h2><q>What did I tell you about the roof?</q><p>Call it and talk out loud. Cut in halfway through, the way you would with anybody.</p></div></li>
+      <li><div><h2>You can watch it think.</h2><ul class="steps"><li>Opening its memory</li><li>Reading three pages</li><li>Checking one against the other</li></ul></div></li>
+      <li><div><h2>Then it talks back.</h2><q class="it">The back corner leaks when the rain comes from the east. You wanted it looked at before summer.</q></div></li>
+      <li><div><h2>It keeps what matters.</h2><p>Tell it once. Then open its memory any time, read every note it holds, fix one or throw it out.</p></div></li>
+      <li><div><h2>It lives on your Mac.</h2><p>Pick a local model and your own computer writes the answer. For a harder question, switch to a cloud model yourself.</p></div></li>
+      <li><div><h2>And it goes with you.</h2><p>The iPhone app shares the same chats, projects and memory.</p></div></li>
+      </ol>
+      <small class="cap">Example conversation</small>
+    </div>
+  </section>
+  <section class="facecall">
+    <div class="holo" data-say="listening">
+      <div class="booth"><img src="img/face.webp" alt="" loading="lazy" decoding="async" hidden><canvas role="img" aria-label="Kore AI's face on a call: a blue hologram of a human head, drawn as a fine mesh of light with rings turning slowly around it. It blinks, looks around and moves its mouth as it speaks"></canvas></div>
+      <div class="chip" aria-hidden="true"><span><i></i><i></i><i></i><i></i></span><b>Listening</b></div>
+    </div>
+    <div class="words">
+      <h2>It has a face, too.</h2>
+      <p>On a call, a blue hologram looks back at you and its mouth moves with the words.</p>
+      <p class="by">Built by Kore SI, for the Mac and the iPhone.</p>
+    </div>
+  </section>
+
+  <a class="next" href="#kore-tv"><img class="icon" src="img/icon-tv.svg" alt="" width="512" height="512" loading="lazy"><span>Next</span><b>Kore TV</b><i aria-hidden="true"></i></a>
+</div>
+
+<!-- KORE TV -->
+<div class="page app-tv" id="p-kore-tv" hidden>
+  <section class="ride" data-ride="room" style="--beats:5">
+    <div class="stage">
+      <div class="scene" role="img" aria-label="A living room at night. The lamp dims and the television lights the room. It moves from favorites to a channel guide, then a list of today's games, then a match fills the screen"></div>
+      <ol class="says">
+      <li><img src="img/room-lamp.webp" alt="A living room at night with a lamp on and a large television on the wall" loading="lazy"><div><img class="icon" src="img/icon-tv.svg" alt="Kore TV app icon" width="512" height="512"><h1>Kore TV</h1><p>Sit down. We'll get the lights.</p></div></li>
+      <li><div><h2>Lights down, screen on.</h2><p>It opens straight to your favorites. Nothing to hunt for.</p></div></li>
+      <li><div><h2>Every channel, one guide.</h2><p>What's on now and what's on next, all from the arrows on the remote.</p></div></li>
+      <li><div><h2>Game day, sorted.</h2><p>Today's and tomorrow's games in one list, with the score or the start time. The ones you can watch are on top with a play mark.</p></div></li>
+      <li><div><h2>One press, full picture.</h2><p>Press again and you're right back where you were.</p></div></li>
+      </ol>
+      <small class="cap">Made-up channels, teams and scores. Kore TV is a player and doesn't come with channels.</small>
+    </div>
+  </section>
+  <section class="lineup">
+    <h2>For the Mac, and for the couch.</h2>
+    <ul>
+      <li><h3>Every game in one place</h3><p>Football, basketball, baseball, hockey, soccer and college, live or coming up. Games you don't have a channel for are grayed out, so you never press a dead one.</p></li>
+      <li><h3>On the Mac</h3><p>The full player, with every view and setting.</p></li>
+      <li><h3>On Fire TV</h3><p>Kore TV Lite, a lighter version made for the remote.</p></li>
+      <li><h3>In two languages</h3><p>English and Spanish, all the way through.</p></li>
+    </ul>
+    <p class="fineprint">Kore TV is a player and doesn't come with channels.</p>
+  </section>
+
+  <a class="next" href="#kore-remote"><img class="icon" src="img/icon-remote.webp" alt="" width="512" height="512" loading="lazy"><span>Next</span><b>Kore Remote</b><i aria-hidden="true"></i></a>
+</div>
+
+<!-- KORE REMOTE -->
+<div class="page app-remote" id="p-kore-remote" hidden>
+  <section class="drive">
+    <div class="say"><img class="icon" src="img/icon-remote.webp" alt="Kore Remote app icon" width="512" height="512"><h1>Your whole computer, in your hand.</h1><p>From the couch, the car or the other side of the house. This one's live. Put your finger on the phone, drag a window, open an app from the dock.</p><p class="try"><i aria-hidden="true"></i>Try it. It's driving itself until you do.</p></div>
+    <div class="scene pair2" data-remote role="application" aria-label="A Mac and an iPhone showing the same desktop. Moving a finger on the phone moves the pointer on both"></div>
+    <small class="cap">Working demo with a made-up desktop</small>
+  </section>
+  <section class="ride" data-ride="link" style="--beats:5">
+    <div class="stage">
+      <div class="scene" role="img" aria-label="A Mac shows a pairing link. An iPhone opens it, turns on its side and shows the Mac's screen. A finger on the phone moves the pointer on both, the connection drops, and it comes back"></div>
+      <ol class="says">
+      <li><img src="img/peek-remote.webp" alt="A Mac and an iPhone showing the same desktop" loading="lazy"><div><h2>Open it on your Mac.</h2><p>Kore Remote is a pair of apps, one on each. The Mac says when it's ready.</p></div></li>
+      <li><div><h2>Pair once.</h2><p>Open the link from your Mac on your phone. The two trade keys, and everything between them is encrypted from then on.</p></div></li>
+      <li><div><h2>There's your Mac.</h2><p>The live screen, with its sound. Turn the phone sideways and it fills.</p></div></li>
+      <li><div><h2>Tap it, steer it, type on it.</h2><p>Touch the screen directly, slide your thumb like a trackpad, or bring up the keyboard.</p></div></li>
+      <li><div><h2>Drop off, and it comes back.</h2><p>Lose signal and it reconnects by itself. It stays yours until you press Disconnect.</p></div></li>
+      </ol>
+      <small class="cap">Example screens</small>
+    </div>
+  </section>
+
+  <a class="next" href="#kore-legion"><img class="icon wide" src="img/logo-legion.webp" alt="" width="640" height="640" loading="lazy"><span>Next</span><b>Kore Legion</b><i aria-hidden="true"></i></a>
+</div>
+
+<!-- DYNASTY -->
+<div class="page app-dynasty" id="p-dynasty" hidden>
+  <section class="ride" data-ride="trade" style="--beats:8">
+    <div class="stage">
+      <canvas class="scene" role="img" aria-label="A live 3D price chart in a made-up market. A trade opens with a stop under it, a gold floor sets itself once the trade is up, the locked amount grows until the price falls back and it sells, another trade is closed small by its stop, and the day is switched off at its limit"></canvas>
+      <ol class="says">
+      <li><img src="img/gyro.webp" alt="Three black metal rings swing around a dark sphere that stays level" loading="lazy"><div><span class="tag">Private trading company</span><h1>Kore Dynasty</h1><p>Our own trading software, trading our own money. Here's how it handles a trade.</p></div></li>
+      <li><div><h2>It gets in with a way out.</h2><p>Every trade opens with its stop already set, and with a cap on how much that one trade can use.</p></div></li>
+      <li><div><h2>It locks in the profit for you.</h2><p>Once a trade is up enough, the software puts a floor under it. You don't press anything.</p></div></li>
+      <li><img class="whole wide" src="img/trade-wide.webp" alt="The demo trading screen. A made-up price climbs across a chart with a gold floor line under it, and a gold box reads LOCKED IN with the amount that is held. The Sell now button sits under it" width="1600" height="800" loading="lazy"><img class="whole tall" src="img/trade-tall.webp" alt="The demo trading screen. A made-up price climbs across a chart with a gold floor line under it, and a gold box reads LOCKED IN with the amount that is held. The Sell now button sits under it" width="780" height="1096" loading="lazy"><div><h2>The floor only goes up.</h2><p>The price climbs, the floor climbs, and so does the amount that's locked in. If the price falls back to the floor, it sells.</p></div></li>
+      <li><div><h2>Sell any time.</h2><p>The lock is automatic, and the choice is still yours. One press and you're out.</p></div></li>
+      <li><div><h2>Some trades lose.</h2><p>That's what the stop is for. It closes the trade while it's small, and the software moves on.</p></div></li>
+      <li><div><h2>A bad day has an end.</h2><p>At the daily loss limit, trading switches off. There's no winning it back tonight.</p></div></li>
+      <li><div><h2>Hands on, or hands off.</h2><p>Let it run by itself or make the call yourself. Demo mode sits right beside live, so new ideas get practiced first.</p></div></li>
+      </ol>
+      <small class="cap">Demo market with made-up prices. In a fast market, a sale can fill lower than the amount shown.</small>
+    </div>
+  </section>
+  <section class="guards">
+    <h2>What's watching every trade.</h2>
+    <ol>
+      <li><h3>A cap on each trade</h3><p>One idea can only ever use so much.</p></li>
+      <li><h3>A limit on open trades</h3><p>It won't pile in, even when everything looks good at once.</p></li>
+      <li><h3>A floor that sets itself</h3><p>It goes in when a trade is up enough, follows the price up and never comes back down.</p></li>
+      <li><h3>A daily loss limit</h3><p>Set on a calm day, so it isn't up for debate on a loud one.</p></li>
+      <li><h3>Automatic mode</h3><p>It can open, manage and close a trade with nobody at the screen.</p></li>
+      <li><h3>Demo beside live</h3><p>The same screen with pretend money, one switch away.</p></li>
+    </ol>
+  </section>
+  <section class="creed">
+    <div class="film" data-live="gyro"><img src="img/gyro.webp" alt="Three black metal rings swing around a dark sphere that stays level" loading="lazy" decoding="async"></div>
+    <div class="lines">
+      <div><h2>Discipline over excitement.</h2><p>Rules get written on calm days so they hold up on loud ones.</p></div>
+      <div><h2>Keep it quiet.</h2><p>We don't post results, and we have nothing to sell you.</p></div>
+    </div>
+    <p class="fine">Kore Dynasty trades only its own money. It doesn't offer signals, advice or investments, and it doesn't take money from anyone else.</p>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about" hidden>
+  <section class="about">
+    <span class="tag">About Kore Ventures</span>
+    <h1>We build what we want to exist.</h1>
+    <ul class="fields" aria-label="The four fields">
+      <li><a href="#robotics"><img class="drift" src="img/macro.webp" alt="" loading="lazy" decoding="async"><b>Robotics</b></a></li>
+      <li><a href="#kore-ai"><img class="drift" src="img/peek-ai.webp" alt="" loading="lazy" decoding="async"><b>Artificial intelligence</b></a></li>
+      <li><a href="#software"><img class="drift" src="img/peek-zero.webp" alt="" loading="lazy" decoding="async"><b>Software</b></a></li>
+      <li><a href="#dynasty"><img class="drift" src="img/gyro.webp" alt="" loading="lazy" decoding="async"><b>Automated trading</b></a></li>
+    </ul>
+    <div class="story">
+      <article><b>01</b><h2>One company, four fields.</h2><p class="reads">Kore Ventures is a technology company that works in robotics, artificial intelligence, software and automated trading. Each one stands on its own. All of them come from the same workshop.</p></article>
+      <article><b>02</b><h2>Machines, minds and apps.</h2><p class="reads">Kore Robotics is designing a drone that rides in your backpack and flies itself. Kore SI makes Kore AI, an assistant that can run on a computer you own, talk with you out loud and remember what matters to you. Kore Legion is a team of agents that watches over your day. Kore Zero gets a home ready for an emergency, Kore TV is a better way to sit down and watch, and Kore Remote puts your Mac in your pocket.</p></article>
+      <article><b>03</b><h2>The quiet one.</h2><p class="reads">Kore Dynasty built its own trading software. It trades its own money by a written set of rules, and it keeps its results to itself.</p></article>
+      <article><b>04</b><h2>One idea.</h2><p class="reads">Intelligent machines are going to be part of everyday life, and the people living with them should be the ones in control.</p></article>
+    </div>
+    <ul class="houses">
+      <li><a href="#robotics"><b>Kore Robotics</b><span>Machines that go where you go.</span><i aria-hidden="true"></i></a></li>
+      <li><a href="#software"><b>Kore software</b><span>Kore Legion, Kore Zero, Kore AI, Kore TV and Kore Remote.</span><i aria-hidden="true"></i></a></li>
+      <li><a href="#dynasty"><b>Kore Dynasty</b><span>Trading software with the brakes built in, trading its own money.</span><i aria-hidden="true"></i></a></li>
+    </ul>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="row">
+    <nav aria-label="Footer"><a href="#robotics">Robotics</a><a href="#software">Software</a><a href="#kore-legion">Kore Legion</a><a href="#kore-zero">Kore Zero</a><a href="#kore-ai">Kore AI</a><a href="#kore-tv">Kore TV</a><a href="#kore-remote">Kore Remote</a><a href="#dynasty">Dynasty</a><a href="#about">About</a><a id="mail" hidden></a></nav>
+    <p>© 2026 Kore Ventures. Drone pictures are concept designs.</p>
+  </div>
+  <div class="word" aria-hidden="true">KORE</div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
